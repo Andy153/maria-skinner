@@ -215,7 +215,6 @@ export const pasteleriaProducts: Product[] = [
     images: [
       "/images/productos/IMG-20260323-WA0021.jpg",
       "/images/productos/masitas-smileys-chupetin.jpeg",
-      "/images/productos/IMG-20260630-WA0023.jpg",
       "/images/productos/20260323_172608.jpg",
     ],
     tag: "Especial",
