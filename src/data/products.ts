@@ -127,6 +127,20 @@ export const pasteleriaProducts: Product[] = [
     category: "Vasitos",
   },
   {
+    id: "especial-navidad-2026",
+    image: "/images/productos/navidad-2026-caja-cerrada.jpeg",
+    images: [
+      "/images/productos/navidad-2026-caja-cerrada.jpeg",
+      "/images/productos/navidad-2026-surtido.jpeg",
+      "/images/productos/navidad-2026-caja-abierta.jpeg",
+    ],
+    tag: "Especial",
+    name: "Especial de Navidad 2026",
+    description: "Caja x 50 unidades.",
+    price: "$24.000",
+    category: "Cajas dulces",
+  },
+  {
     id: "caja-alfajorcitos",
     image: "/images/productos/caja-dulce-variada.jpg",
     images: [
@@ -136,7 +150,7 @@ export const pasteleriaProducts: Product[] = [
     tag: "Caja",
     name: "Caja de alfajorcitos y brownies",
     description: "90 unidades aprox.",
-    price: "$35.000",
+    price: "$40.000",
     category: "Cajas dulces",
   },
   {
@@ -146,7 +160,7 @@ export const pasteleriaProducts: Product[] = [
     name: "Caja de tarteletas",
     description:
       "40 unidades aprox. Lemon Pie, ganache de chocolate, dulce de leche y merengue italiano, dulce de leche y ganache de chocolate.",
-    price: "$35.000",
+    price: "$40.000",
     category: "Cajas dulces",
   },
   {
@@ -200,7 +214,7 @@ export const pasteleriaProducts: Product[] = [
     image: "/images/productos/IMG-20260323-WA0021.jpg",
     images: [
       "/images/productos/IMG-20260323-WA0021.jpg",
-      "/images/productos/IMG-20260630-WA0028.jpg",
+      "/images/productos/masitas-smileys-chupetin.jpeg",
       "/images/productos/IMG-20260630-WA0023.jpg",
       "/images/productos/20260323_172608.jpg",
     ],
